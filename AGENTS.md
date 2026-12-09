@@ -9,8 +9,7 @@ CLI. Sites own their look; do not grow this into a UI kit.
   (8bdce88). Keep them in step: "yaptake" must bake to yaptake.com's bytes.
 - Runtime stays dependency-free and under the size cap (`bun run size`).
 - `dist/` is committed; run `bun run build` and commit it with source changes.
-- Local checks: `bun run check:code`; browser tests through
-  `/Users/bg/.bun/bin/host-run --mode=shared --lane=browser --label=<unique> -- bun run test:browser`.
+- Local checks: `bun run check:code`; browser tests with `bun run test:browser`.
   Never system Chrome; Playwright's provisioned Chromium only.
 - Deliver through a PR; `Required` must pass. Releasing: bump `version` and
   `CHANGELOG.md` in a PR; on merge the tagger app tags `v<version>` and the

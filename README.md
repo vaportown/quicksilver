@@ -45,9 +45,6 @@ npx -y -p playwright-core@1.62.0 -p https://github.com/hraness/quicksilver/relea
   quicksilver-bake --word sponge --out public/assets/quicksilver
 ```
 
-On the Hraness Macs, run this under
-`/Users/bg/.bun/bin/host-run --mode=shared --lane=browser --label=<site>-quicksilver-bake -- ...`.
-
 The bake runs headless in Playwright's provisioned Chromium (or the Chrome for
 Testing build it installed). It refuses the installed Google Chrome app,
 symlinks to it and any executable override. It writes four files, each named by
@@ -218,7 +215,7 @@ Follow the recipe above, with these differences:
 ```sh
 bun install
 bun run check:code            # lint, typecheck, build, unit tests, size cap, package smoke
-/Users/bg/.bun/bin/host-run --mode=shared --lane=browser --label=quicksilver-browser -- bun run test:browser
+bun run test:browser
 ```
 
 `test:browser` bakes "yaptake", mounts it on a page served through request

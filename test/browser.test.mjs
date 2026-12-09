@@ -2,7 +2,7 @@
 // The wordmark in a real browser: bakes "yaptake" with quicksilver-bake, mounts it on a page served
 // by request interception (no server is started), and checks that it draws, falls back, fits at
 // 320 px, pauses off screen, comes to rest and leaves the click to the element. Runs in Playwright's provisioned
-// Chromium; locally under host-run --lane=browser. Writes pictures to $QUICKSILVER_EVIDENCE if set.
+// Chromium. Writes pictures to $QUICKSILVER_EVIDENCE if set.
 import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync, rmSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
