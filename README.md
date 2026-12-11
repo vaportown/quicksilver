@@ -26,13 +26,13 @@ The package ships as an immutable GitHub Release tarball, never npm, like
 without a token.
 
 ```json
-"@hraness/quicksilver": "https://github.com/hraness/quicksilver/releases/download/v1.1.0/hraness-quicksilver-1.1.0.tgz"
+"@hraness/quicksilver": "https://github.com/vaportown/quicksilver/releases/download/v1.1.0/hraness-quicksilver-1.1.0.tgz"
 ```
 
-- **bun:** `bun add @hraness/quicksilver@https://github.com/hraness/quicksilver/releases/download/v1.1.0/hraness-quicksilver-1.1.0.tgz`
+- **bun:** `bun add @hraness/quicksilver@https://github.com/vaportown/quicksilver/releases/download/v1.1.0/hraness-quicksilver-1.1.0.tgz`
   (use `name@url`, since a bare URL can fail to resolve). `bun.lock` records the
   tarball's `sha512` integrity, and CI runs `bun install --frozen-lockfile`.
-- **npm:** `npm install https://github.com/hraness/quicksilver/releases/download/v1.1.0/hraness-quicksilver-1.1.0.tgz`.
+- **npm:** `npm install https://github.com/vaportown/quicksilver/releases/download/v1.1.0/hraness-quicksilver-1.1.0.tgz`.
   `package-lock.json` records `resolved` and `integrity`, and CI runs `npm ci`.
 - Each release body lists the tarball's sha256, and `SHA256SUMS` is attached as
   an asset. To check by hand: `curl -sL <url> | shasum -a 256`.
@@ -41,7 +41,7 @@ without a token.
 
 ```sh
 npx -y playwright-core@1.62.0 install chromium      # Playwright's own Chromium, once per machine
-npx -y -p playwright-core@1.62.0 -p https://github.com/hraness/quicksilver/releases/download/v1.1.0/hraness-quicksilver-1.1.0.tgz \
+npx -y -p playwright-core@1.62.0 -p https://github.com/vaportown/quicksilver/releases/download/v1.1.0/hraness-quicksilver-1.1.0.tgz \
   quicksilver-bake --word sponge --out public/assets/quicksilver
 ```
 
