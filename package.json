@@ -13,11 +13,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hraness/quicksilver.git"
+    "url": "git+https://github.com/vaportown/quicksilver.git"
   },
-  "homepage": "https://github.com/hraness/quicksilver#readme",
+  "homepage": "https://github.com/vaportown/quicksilver#readme",
   "bugs": {
-    "url": "https://github.com/hraness/quicksilver/issues"
+    "url": "https://github.com/vaportown/quicksilver/issues"
   },
   "keywords": [
     "webgl",
