@@ -1,7 +1,8 @@
 # @hraness/quicksilver
 
-A word in liquid metal on a link or button: the "yaptake" wordmark that closes
-[yaptake.com](https://yaptake.com), as a package any site can use.
+A word in liquid metal on a link or button, as a package any site can use. It
+was first drawn for the link that closed [VaporCut](https://vaporcut.com)'s site,
+when the product was called Yaptake.
 
 - **Runtime** (`mount`): vanilla TypeScript, ESM, no dependencies, about 5 KB
   gzipped. It draws the live letters over the element's still picture, leaning
@@ -13,8 +14,9 @@ A word in liquid metal on a link or button: the "yaptake" wordmark that closes
   font) and writes its distance field, light and dark stills and a manifest.
   You run it once at dev time and commit the output.
 
-The shader, frame and bake are taken unchanged from hraness/yaptake (8bdce88).
-Baking "yaptake" with this package gives byte-identical files to yaptake.com's
+The shader, frame and bake are taken unchanged from VaporCut's repository
+(`hraness/yaptake` at 8bdce88, its name then). Baking "yaptake" with this package
+gives byte-identical files to the ones VaporCut's site served then
 (`wordmark-field.69d94236.png` and both stills).
 
 ## Integration recipe (for a site)
@@ -97,7 +99,7 @@ about 2 KB. Size and look are set with custom properties on the element:
 
 | Property | Default |
 | --- | --- |
-| `--quicksilver-width` | `clamp(232px, 60vw, 440px)` (yaptake.com's), never wider than its container |
+| `--quicksilver-width` | `clamp(232px, 60vw, 440px)`, never wider than its container |
 | `--quicksilver-aspect` | `10 / 3`; set it to the manifest's `aspectRatio` |
 | `--quicksilver-focus` | `2px solid currentColor`; set it to the site's focus ring |
 | `--quicksilver-focus-offset`, `--quicksilver-radius` | `4px`, `12px` |
@@ -165,17 +167,17 @@ How it behaves:
   puts a server-rendered picture, the `quicksilver` class and
   `data-quicksilver` back as they were.
 - `mount` handles Space on a link (no modifiers, and not if a handler already
-  called `preventDefault`). When moving yaptake.com's own `wordmark()` to
-  this package, drop its Space handler so the link is not activated twice.
+  called `preventDefault`). If the link already has its own Space handler, drop
+  it so the link is not activated twice.
 
 ### 6. Analytics convention
 
 The package sends nothing. In `onActivate`, send
 `cta clicked` with `{ placement: "wordmark" }` (plus the site's usual `cta`
 value), next to whatever download event the site already sends from the
-link's own handler. Keep the existing events as they are. That is what
-yaptake.com does: `cta clicked {cta: "mac download", placement: "wordmark"}`,
-alongside its unchanged `download started`.
+link's own handler. Keep the existing events as they are. On a Mac download
+link that is `cta clicked {cta: "mac download", placement: "wordmark"}`,
+alongside the unchanged `download started`.
 
 ### 7. Accessibility
 
