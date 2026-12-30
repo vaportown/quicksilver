@@ -9,7 +9,7 @@ bundling and redistributing the font with software as long as OFL.txt travels wi
 it and the font is not sold on its own. The font keeps its own licence; the MIT
 licence of this package does not apply to it.
 
-The bundled file is the same Latin subset yaptake.com serves, limited to weights
+The bundled file is the same Latin subset vaporcut.com serves, limited to weights
 300-700 and Latin, with fonttools 4.68.0:
 fonttools varLib.instancer 'FunnelDisplay[wght].ttf' wght=300:700 -o FD-lim.ttf
 pyftsubset FD-lim.ttf --unicodes='U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2190-2193,U+2212,U+2215' --layout-features='*' --flavor=woff2

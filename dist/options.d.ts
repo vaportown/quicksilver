@@ -7,7 +7,7 @@ import type { Frame, Shape } from "./shader.js";
 export type Theme = "auto" | "light" | "dark";
 export type Finish = "edged" | "plain" | "auto";
 export type Mode = "live" | "still";
-/** The defaults yaptake.com's closing wordmark uses; `quicksilver-bake` writes the same into its manifest. */
+/** The defaults VaporCut's closing wordmark used; `quicksilver-bake` writes the same into its manifest. */
 export declare const DEFAULTS: {
     /** The share of the square field's height the box shows: 0.3 makes a 10:3 box. */
     readonly band: 0.3;

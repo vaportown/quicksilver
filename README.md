@@ -1,8 +1,8 @@
 # @hraness/quicksilver
 
 A word in liquid metal on a link or button, as a package any site can use. It
-was first drawn for the link that closed [VaporCut](https://vaporcut.com)'s site,
-when the product was called Yaptake.
+was first drawn for the link at the foot of [VaporCut](https://vaporcut.com)'s
+pages, when the product was called Yaptake.
 
 - **Runtime** (`mount`): vanilla TypeScript, ESM, no dependencies, about 5 KB
   gzipped. It draws the live letters over the element's still picture, leaning
